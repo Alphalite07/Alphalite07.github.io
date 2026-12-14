@@ -4,29 +4,31 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-  <title>Anbu — Scientific Computing, Acoustic Cryptography &amp; Zero-Dependency Software</title>
-  <meta name="description" content="Anbu (Alphalite07) — IISER Pune. I engineer air-gapped encrypted acoustic modems, browser-native bioinformatics workbenches, quiet desktop companions, and zero-dependency engines from first principles." />
+  <!-- Title and social copy are refreshed from site.config.js on load. -->
+  <title>Anbu — Bioacoustics, Marine PAM &amp; Acoustic DSP</title>
+  <meta name="description" content="Anbu (Alphalite07), IISER Pune. Passive acoustic monitoring for 96–500 kHz marine and ultrasonic recordings, bioacoustics research tooling, encrypted acoustic modems and zero-dependency software." />
   <meta name="author" content="Anbu" />
   <meta name="color-scheme" content="dark light" />
   <meta name="theme-color" content="#0B0D10" />
+  <link rel="canonical" href="https://alphalite07.github.io/" />
 
   <!-- Social preview ------------------------------------------------------- -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Anbu // Alphalite07" />
-  <meta property="og:title" content="Anbu — Scientific Computing, Acoustic Cryptography &amp; Zero-Dependency Software" />
-  <meta property="og:description" content="IISER Pune. Air-gapped encrypted acoustic modems, browser-native bioinformatics workbenches, and zero-dependency engines, built from first principles." />
+  <meta property="og:title" content="Anbu — Bioacoustics, Marine PAM &amp; Acoustic DSP" />
+  <meta property="og:description" content="IISER Pune. Passive acoustic monitoring for 96–500 kHz marine and ultrasonic recordings, plus encrypted acoustic modems and zero-dependency software." />
   <meta property="og:url" content="https://alphalite07.github.io/" />
   <meta property="og:image" content="https://github.com/Alphalite07.png" />
   <meta property="og:image:alt" content="Anbu (Alphalite07) GitHub avatar" />
   <meta property="og:image:width" content="460" />
   <meta property="og:image:height" content="460" />
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Anbu — Scientific Computing, Acoustic Cryptography &amp; Zero-Dependency Software" />
-  <meta name="twitter:description" content="IISER Pune. Air-gapped encrypted acoustic modems, browser-native bioinformatics workbenches, and zero-dependency engines, built from first principles." />
+  <meta name="twitter:title" content="Anbu — Bioacoustics, Marine PAM &amp; Acoustic DSP" />
+  <meta name="twitter:description" content="IISER Pune. Passive acoustic monitoring for 96–500 kHz marine and ultrasonic recordings, plus encrypted acoustic modems and zero-dependency software." />
   <meta name="twitter:image" content="https://github.com/Alphalite07.png" />
   <meta name="twitter:image:alt" content="Anbu (Alphalite07) GitHub avatar" />
 
-  <!-- Inline SVG favicon: oscilloscope wave + A7 monogram, no external asset -->
+  <!-- Inline SVG favicon: oscilloscope wave + underline, no external asset -->
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B0D10'/%3E%3Cpath d='M14 25c5 0 5-9 10-9s5 18 10 18 5-13 10-13 4 6 6 6' fill='none' stroke='%2310B981' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M20 45h24' stroke='%23F59E0B' stroke-width='5' stroke-linecap='round'/%3E%3C/svg%3E" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -56,8 +58,10 @@
     })();
   </script>
 
-  <link rel="stylesheet" href="styles.css?v=9" />
-  <script src="main.js?v=9" defer></script>
+  <link rel="stylesheet" href="styles.css?v=10" />
+  <!-- site.config.js holds every word and link. Load it before main.js. -->
+  <script src="site.config.js?v=10" defer></script>
+  <script src="main.js?v=10" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -67,7 +71,7 @@
       <a class="brand" href="#top" aria-label="Anbu, back to top">
         <img class="brand__dot" src="https://github.com/Alphalite07.png" alt="" width="24" height="24" decoding="async" data-avatar />
         <span class="brand__mono" aria-hidden="true">A</span>
-        <span class="brand__word">anbu <span class="brand__slash">//</span> alphalite07</span>
+        <span class="brand__word" data-brand-word>anbu <span class="brand__slash">//</span> alphalite07</span>
       </a>
 
       <nav class="site-nav" aria-label="Page sections">
@@ -104,306 +108,44 @@
         <div class="hero__copy">
           <p class="status-pill">
             <span class="status-pill__dot" aria-hidden="true"></span>
-            <span>IISER Pune · Systems, Computational Bio &amp; Applied Crypto</span>
+            <span data-hero="statusPill">IISER Pune · Bioacoustics, Marine PAM &amp; Acoustic DSP</span>
           </p>
 
-          <h1 class="hero__title" id="hero-title">
-            Precise software,<br />
+          <h1 class="hero__title" id="hero-title" data-hero="headline">
+            Listening to the ocean,<br />
             built from <span class="text-emerald">first principles</span>.
           </h1>
 
-          <p class="hero__lede">
-            I engineer air-gapped encrypted acoustic modems, browser-native bioinformatics
-            workbenches, quiet desktop companions, and zero-dependency engines. Math and
-            biology at IISER Pune; systems engineering everywhere else.
+          <p class="hero__lede" data-hero="bio">
+            I engineer passive acoustic monitoring for 96–500 kHz marine and ultrasonic
+            recordings, plus the bioacoustics tooling around it: Raven Pro and Triton LTSA
+            workflows, click detectors, ecological indices and active-learning review. I also
+            build encrypted acoustic modems, bioinformatics workbenches and zero-dependency
+            software.
           </p>
 
-          <p class="capability-strip" aria-label="Capabilities">
-            <span>4 live interactive apps</span>
-            <span class="capability-strip__sep" aria-hidden="true">·</span>
-            <span>Rust / WASM / Python / Vanilla JS</span>
-            <span class="capability-strip__sep" aria-hidden="true">·</span>
-            <span>Zero-bloat craft</span>
-          </p>
+          <p class="capability-strip" aria-label="Capabilities" data-hero="strip"></p>
 
-          <div class="hero__actions">
-            <a class="btn btn--primary" href="#apps">
-              Explore live apps
-              <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14m0 0 6-6m-6 6-6-6"></path></svg>
-            </a>
-            <a class="btn btn--ghost" href="https://github.com/Alphalite07" target="_blank" rel="noopener noreferrer">
-              GitHub
-              <svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-            </a>
-            <a class="btn btn--ghost" href="https://www.linkedin.com/in/anbu-saravanan-/" target="_blank" rel="noopener noreferrer">
-              LinkedIn
-              <svg viewBox="0 0 24 24" aria-hidden="true" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-            </a>
-            <button class="btn btn--quiet" type="button" data-copy-email>
-              <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"></rect><path d="M5 15V6a2 2 0 0 1 2-2h9"></path></svg>
-              Copy email
-            </button>
-          </div>
+          <div class="hero__actions" data-hero="ctas"></div>
         </div>
 
-        <aside class="hero__telemetry mono" aria-label="Telemetry">
-          <div class="telemetry-row">
-            <span class="telemetry-row__key">LOC</span>
-            <span class="telemetry-row__val">18.51°N 73.91°E</span>
-          </div>
-          <div class="telemetry-row">
-            <span class="telemetry-row__key">BASE</span>
-            <span class="telemetry-row__val">Pune, IN</span>
-          </div>
-          <div class="telemetry-row">
-            <span class="telemetry-row__key">MODE</span>
-            <span class="telemetry-row__val text-emerald">First principles</span>
-          </div>
-          <div class="telemetry-row">
-            <span class="telemetry-row__key">STACK</span>
-            <span class="telemetry-row__val">Zero dependency</span>
-          </div>
-          <div class="telemetry-bars" aria-hidden="true">
-            <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
-          </div>
-        </aside>
+        <aside class="hero__telemetry mono" aria-label="Telemetry" data-hero="telemetry"></aside>
       </div>
     </section>
 
     <!-- ============================== APPS ============================== -->
     <section class="section" id="apps" aria-labelledby="apps-title">
       <div class="shell">
-        <header class="section-head reveal">
-          <div>
-            <p class="eyebrow mono">01 / Launchpad</p>
-            <h2 class="section-title" id="apps-title">Flagship live apps</h2>
-          </div>
-          <p class="section-desc">
-            Four working systems, not screenshots. Each one runs in the browser, and three
-            ship as native artifacts too.
-          </p>
-        </header>
-
-        <div class="app-grid">
-          <!-- Sonic-Link -->
-          <article class="app-card reveal" style="--i:0">
-            <div class="app-card__head">
-              <p class="app-card__tag mono">Applied crypto · Acoustic DSP · Rust / WASM / Tauri v2</p>
-              <span class="app-card__index mono" aria-hidden="true">01</span>
-            </div>
-            <h3 class="app-card__title">Sonic-Link</h3>
-            <p class="app-card__summary">
-              Air-gapped, end-to-end encrypted data-over-sound communicator running as a WASM
-              PWA and Tauri desktop app. Implements XChaCha20-Poly1305 with HKDF-SHA256
-              forward-secret ratcheting, X25519 QR/acoustic pairing, Audible &amp; Ultrasonic
-              (17.3–19.9 kHz) Dynamic FHSS, CCSDS Reed-Solomon RS(255,223), Chameleon dual-slot
-              plausible deniability, Stego-WAV ultrasonic embedding, 48×48 scrambled RGB SSTV,
-              and encrypted live vector sketching.
-            </p>
-            <ul class="pills" aria-label="Architecture">
-              <li class="pill">Rust</li>
-              <li class="pill">WASM</li>
-              <li class="pill">Tauri v2</li>
-              <li class="pill">XChaCha20</li>
-              <li class="pill">Reed-Solomon</li>
-            </ul>
-            <div class="app-card__foot">
-              <p class="app-cue">
-                <span class="app-cue__label">Try inside</span>
-                <span class="app-cue__arrow" aria-hidden="true">→</span>
-                <span>Virtual Air-Gap Sandbox with AWGN noise and multipath, no mic needed.</span>
-              </p>
-              <div class="app-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://alphalite07.github.io/Sonic-Link/" target="_blank" rel="noopener noreferrer">
-                  Launch live app
-                  <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/Alphalite07/Sonic-Link" target="_blank" rel="noopener noreferrer">Source</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- HelixForge -->
-          <article class="app-card reveal" style="--i:1">
-            <div class="app-card__head">
-              <p class="app-card__tag mono">Computational biology · Scientific computing · 3D viz</p>
-              <span class="app-card__index mono" aria-hidden="true">02</span>
-            </div>
-            <h3 class="app-card__title">HelixForge</h3>
-            <p class="app-card__summary">
-              Standalone client-side bioinformatics and algorithms workbench spanning 30+
-              interactive modules: Needleman-Wunsch/Smith-Waterman DP inspector, BLAST +
-              Karlin–Altschul stats, HMMs (Viterbi/Baum-Welch), Gibbs/MEME motif discovery,
-              2D/3D REMC protein folding, Gillespie SSA stochastic kinetics, AlphaFold DB +
-              interactive 3D viewport with ChimeraX CLI &amp; Kabsch RMSD, NGS/VCF/GWAS/scRNA-seq
-              pipelines, FBA/RK4 ODE phase planes, BWT/FM-Index, and De Bruijn assembly.
-            </p>
-            <ul class="pills" aria-label="Architecture">
-              <li class="pill">Python</li>
-              <li class="pill">Vanilla JS</li>
-              <li class="pill">Canvas / WebGL</li>
-              <li class="pill">NumPy</li>
-            </ul>
-            <div class="app-card__foot">
-              <p class="app-cue">
-                <span class="app-cue__label">Try inside</span>
-                <span class="app-cue__arrow" aria-hidden="true">→</span>
-                <span>Inspect alignment DP cells live, or load 3D Ubiquitin in the ChimeraX CLI.</span>
-              </p>
-              <div class="app-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://alphalite07.github.io/Helixforge/" target="_blank" rel="noopener noreferrer">
-                  Launch live app
-                  <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/Alphalite07/Helixforge" target="_blank" rel="noopener noreferrer">Source</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- VPet -->
-          <article class="app-card reveal" style="--i:2">
-            <div class="app-card__head">
-              <p class="app-card__tag mono">Windows desktop app · HTML5 Canvas engine · Product craft</p>
-              <span class="app-card__index mono" aria-hidden="true">03</span>
-            </div>
-            <h3 class="app-card__title">VPet</h3>
-            <p class="app-card__summary">
-              Quiet desktop companions shipped as a standalone Windows executable
-              (<code>VPet.exe</code>) paired with an interactive browser sandbox. Features 14
-              hand-inked HD Classic Cel animals, a custom sprite-sheet state machine, 2D physics
-              (ball bounce/spin, gravity, squash-and-stretch, particles), pointer/laser
-              interaction logic, natural-language commands, focus timer sessions, and an
-              Alabaster/Obsidian design system.
-            </p>
-            <ul class="pills" aria-label="Architecture">
-              <li class="pill">Python</li>
-              <li class="pill">HTML5 Canvas</li>
-              <li class="pill">Win32 EXE</li>
-              <li class="pill">State machine</li>
-            </ul>
-            <div class="app-card__foot">
-              <p class="app-cue">
-                <span class="app-cue__label">Try inside</span>
-                <span class="app-cue__arrow" aria-hidden="true">→</span>
-                <span>Pet, drag, toss a ball, or toggle the laser in the live browser sandbox.</span>
-              </p>
-              <div class="app-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://alphalite07.github.io/Virtual-Pet/" target="_blank" rel="noopener noreferrer">
-                  Launch live app
-                  <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/Alphalite07/Virtual-Pet" target="_blank" rel="noopener noreferrer">Source</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- FretLab Ultimate — features verified from the Fret repository -->
-          <article class="app-card reveal" style="--i:3">
-            <div class="app-card__head">
-              <p class="app-card__tag mono">Audio / music tech · Interactive web app</p>
-              <span class="app-card__index mono" aria-hidden="true">04</span>
-            </div>
-            <h3 class="app-card__title">FretLab Ultimate</h3>
-            <p class="app-card__summary">
-              Browser-native guitar workstation with ten studio rooms on React 19, TypeScript,
-              and raw Web Audio DSP. Chord-aware CAGED fretboard with 12 lick generators and a
-              speed trainer, live McLeod NSDF pitch plus 8192-point FFT chord detection, a
-              16/32-step TAB studio, Karplus-Strong physical modelling, a Song Maker with
-              MIDI/WAV/PDF export, and a WSOLA song slowdowner with offline key, BPM and chord
-              transcription.
-            </p>
-            <ul class="pills" aria-label="Architecture">
-              <li class="pill">React 19</li>
-              <li class="pill">TypeScript</li>
-              <li class="pill">Web Audio DSP</li>
-              <li class="pill">Karplus-Strong</li>
-              <li class="pill">WebMIDI</li>
-            </ul>
-            <div class="app-card__foot">
-              <p class="app-cue">
-                <span class="app-cue__label">Try inside</span>
-                <span class="app-cue__arrow" aria-hidden="true">→</span>
-                <span>Detect a chord live in the Live Sound AI room, or export an arrangement as MIDI.</span>
-              </p>
-              <div class="app-card__actions">
-                <a class="btn btn--primary btn--sm" href="https://alphalite07.github.io/Fret/" target="_blank" rel="noopener noreferrer">
-                  Launch live app
-                  <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
-                </a>
-                <a class="btn btn--ghost btn--sm" href="https://github.com/Alphalite07/Fret" target="_blank" rel="noopener noreferrer">Source</a>
-              </div>
-            </div>
-          </article>
-        </div>
+        <header class="section-head reveal" data-section-head="apps"></header>
+        <div class="app-grid" id="app-grid"></div>
       </div>
     </section>
 
     <!-- ============================== SYSTEMS ============================== -->
     <section class="section section--tight" id="systems" aria-labelledby="systems-title">
       <div class="shell">
-        <header class="section-head reveal">
-          <div>
-            <p class="eyebrow mono">02 / Research &amp; backend</p>
-            <h2 class="section-title" id="systems-title">Core systems</h2>
-          </div>
-          <p class="section-desc">
-            Non-hosted work: research pipelines, browser media engines, and concurrent
-            backends that run closer to the metal.
-          </p>
-        </header>
-
-        <div class="systems-grid">
-          <article class="system-card reveal" style="--i:0">
-            <div class="system-card__head">
-              <span class="system-card__index mono">S/01</span>
-              <span class="system-card__meta mono">Research · Python</span>
-            </div>
-            <h3 class="system-card__title">Omni-Modal Bioacoustics Suite</h3>
-            <p class="system-card__body">
-              Local Python workbench for marine and ultrasonic (96–500 kHz) recordings:
-              spectrograms, LTSA, click and bearing telemetry, and pattern recognition.
-              Bridges IISER biology fieldwork with a reproducible DSP chain.
-            </p>
-            <a class="system-card__link mono" href="https://github.com/Alphalite07/Bioacoustics-Suite" target="_blank" rel="noopener noreferrer">
-              Inspect source
-              <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <article class="system-card reveal" style="--i:1">
-            <div class="system-card__head">
-              <span class="system-card__index mono">S/02</span>
-              <span class="system-card__meta mono">Zero dependency · Web</span>
-            </div>
-            <h3 class="system-card__title">Asciify Studio Engine</h3>
-            <p class="system-card__body">
-              Zero-dependency browser media engine with real-time HTML5 Canvas webcam frame
-              extraction, raw binary hex and magic-number file validation, and multi-threaded
-              Web Worker GIF encoding.
-            </p>
-            <a class="system-card__link mono" href="https://github.com/Alphalite07/Asciify" target="_blank" rel="noopener noreferrer">
-              Inspect source
-              <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-
-          <article class="system-card reveal" style="--i:2">
-            <div class="system-card__head">
-              <span class="system-card__index mono">S/03</span>
-              <span class="system-card__meta mono">Concurrency · Python</span>
-            </div>
-            <h3 class="system-card__title">Async Poker &amp; Prediction Engine</h3>
-            <p class="system-card__body">
-              High-concurrency Python/AsyncIO Discord engine with multi-variant poker state
-              machines (Texas Hold'em, Omaha), dynamic side-pot math, Polymarket predictive
-              match windowing, ASCII animations, and a persistent SQLite economy.
-            </p>
-            <a class="system-card__link mono" href="https://github.com/Alphalite07/Poker-Bot" target="_blank" rel="noopener noreferrer">
-              Inspect source
-              <span aria-hidden="true">↗</span>
-            </a>
-          </article>
-        </div>
+        <header class="section-head reveal" data-section-head="systems"></header>
+        <div class="systems-grid" id="systems-grid"></div>
       </div>
     </section>
 
@@ -412,10 +154,10 @@
       <div class="shell">
         <header class="repos-head reveal">
           <div>
-            <p class="eyebrow mono">03 / Repository telemetry</p>
-            <h2 class="section-title" id="repos-title">Live from GitHub</h2>
-            <p class="section-desc">
-              Pulled from the public GitHub API, newest first. Forks and flagship projects are
+            <p class="eyebrow mono" data-sec="repos.eyebrow">03 / Repository telemetry</p>
+            <h2 class="section-title" id="repos-title" data-sec="repos.title">Live from GitHub</h2>
+            <p class="section-desc" data-sec="repos.desc">
+              Fetched from the public GitHub API, newest first. Flagship and system repos are
               filtered by default.
             </p>
           </div>
@@ -450,129 +192,16 @@
     <!-- ============================== STACK ============================== -->
     <section class="section" id="stack" aria-labelledby="stack-title">
       <div class="shell">
-        <header class="section-head reveal">
-          <div>
-            <p class="eyebrow mono">04 / Competency matrix</p>
-            <h2 class="section-title" id="stack-title">Core competencies</h2>
-          </div>
-          <p class="section-desc">
-            Four pillars. Each one ends in something shipped, not a certificate.
-          </p>
-        </header>
-
-        <div class="pillar-grid">
-          <article class="pillar reveal" style="--i:0">
-            <div class="pillar__head">
-              <span class="pillar__index mono">P1</span>
-              <h3 class="pillar__title">Systems &amp; applied crypto</h3>
-            </div>
-            <ul class="pillar__list">
-              <li>Rust</li>
-              <li>WebAssembly (WASM)</li>
-              <li>Tauri v2</li>
-              <li>XChaCha20-Poly1305 / X25519</li>
-              <li>Reed-Solomon FEC</li>
-              <li>Raw binary parsing</li>
-              <li>Linux / CLI</li>
-            </ul>
-          </article>
-
-          <article class="pillar reveal" style="--i:1">
-            <div class="pillar__head">
-              <span class="pillar__index mono">P2</span>
-              <h3 class="pillar__title">Computational bio &amp; DSP</h3>
-            </div>
-            <ul class="pillar__list">
-              <li>Web Audio DSP — NSDF / FFT, Karplus-Strong, WSOLA</li>
-              <li>FHSS &amp; acoustic modems</li>
-              <li>HMMs / MCMC / REMC</li>
-              <li>Sequence &amp; graph algorithms (DP, BWT, De Bruijn)</li>
-              <li>ODE / FBA simulation</li>
-            </ul>
-          </article>
-
-          <article class="pillar reveal" style="--i:2">
-            <div class="pillar__head">
-              <span class="pillar__index mono">P3</span>
-              <h3 class="pillar__title">Interactive graphics &amp; web</h3>
-            </div>
-            <ul class="pillar__list">
-              <li>Vanilla ES6+ JavaScript</li>
-              <li>HTML5 Canvas &amp; 2D physics</li>
-              <li>Web Workers</li>
-              <li>PWAs</li>
-              <li>Web Audio</li>
-              <li>3D molecular visualization</li>
-            </ul>
-          </article>
-
-          <article class="pillar reveal" style="--i:3">
-            <div class="pillar__head">
-              <span class="pillar__index mono">P4</span>
-              <h3 class="pillar__title">Backend &amp; concurrency</h3>
-            </div>
-            <ul class="pillar__list">
-              <li>Python (AsyncIO / OOP)</li>
-              <li>Event-driven state machines</li>
-              <li>SQLite</li>
-              <li>REST &amp; WebSocket APIs</li>
-              <li>Windows desktop packaging</li>
-            </ul>
-          </article>
-        </div>
+        <header class="section-head reveal" data-section-head="stack"></header>
+        <div class="pillar-grid" id="pillar-grid"></div>
       </div>
     </section>
 
     <!-- ============================== OFFLINE ============================== -->
     <section class="section" id="offline" aria-labelledby="offline-title">
       <div class="shell">
-        <header class="section-head reveal">
-          <div>
-            <p class="eyebrow mono">05 / Beyond the screen</p>
-            <h2 class="section-title" id="offline-title">Offline telemetry</h2>
-          </div>
-          <p class="section-desc">
-            Messy in the physical world, spotless in the codebase.
-          </p>
-        </header>
-
-        <div class="bento-grid">
-          <article class="bento reveal" style="--i:0">
-            <p class="bento__label mono">T/01 · Motion</p>
-            <h3 class="bento__title">Western Ghats &amp; throttle</h3>
-            <p class="bento__body">
-              Early-morning motorcycle tours and spirited drives through the winding roads of
-              Maharashtra, Kerala, and Karnataka. Hairpins are just geometry with consequences.
-            </p>
-          </article>
-
-          <article class="bento reveal" style="--i:1">
-            <p class="bento__label mono">T/02 · Pressure</p>
-            <h3 class="bento__title">Competitive instinct</h3>
-            <p class="bento__body">
-              Former competitive esports player. Analytical under pressure, obsessed with
-              mechanics, always looking for the extra edge that comes from repetition.
-            </p>
-          </article>
-
-          <article class="bento reveal" style="--i:2">
-            <p class="bento__label mono">T/03 · Sound</p>
-            <h3 class="bento__title">Guitar &amp; acoustics</h3>
-            <p class="bento__body">
-              Drawn to sound from every angle: playing guitar through FretLab, decoding
-              bioacoustics, and hiding encrypted packets inside ultrasonic audio.
-            </p>
-          </article>
-
-          <article class="bento reveal" style="--i:3">
-            <p class="bento__label mono">T/04 · Method</p>
-            <h3 class="bento__title">First-principles curiosity</h3>
-            <p class="bento__body">
-              Deep love for math, biology, and reverse-engineering. Happy to tear down a working
-              system just to rebuild it 10% cleaner and faster.
-            </p>
-          </article>
-        </div>
+        <header class="section-head reveal" data-section-head="offline"></header>
+        <div class="bento-grid" id="bento-grid"></div>
       </div>
     </section>
   </main>
@@ -582,10 +211,10 @@
     <div class="shell">
       <div class="site-foot__top">
         <div class="site-foot__brand">
-          <span class="mono site-foot__word">anbu <span class="brand__slash">//</span> alphalite07</span>
-          <p class="site-foot__line">
-            Scientific computing, acoustic cryptography, and zero-dependency software.
-            Built in Pune, deployed on GitHub Pages.
+          <span class="mono site-foot__word" data-brand-word>anbu <span class="brand__slash">//</span> alphalite07</span>
+          <p class="site-foot__line" data-foot-line>
+            Bioacoustics, acoustic cryptography and zero-dependency software. Built in Pune,
+            deployed on GitHub Pages.
           </p>
         </div>
 
@@ -597,7 +226,7 @@
             <span data-theme-label>Obsidian</span> theme
           </button>
           <button class="btn btn--ghost btn--sm" type="button" data-toggle-grid aria-pressed="false">
-            Oscilloscope grid
+            <span data-grid-label>Oscilloscope grid</span>
           </button>
           <button class="btn btn--ghost btn--sm" type="button" data-open-support>
             Fuel open-source work (UPI)
@@ -606,14 +235,16 @@
       </div>
 
       <div class="site-foot__bottom">
-        <p class="mono site-foot__meta">© <span data-year>2026</span> Anbu · IISER Pune</p>
+        <p class="mono site-foot__meta"><span data-foot-meta>© 2026 Anbu · IISER Pune</span></p>
         <div class="site-foot__links">
           <a class="foot-link" href="https://github.com/Alphalite07" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
           <a class="foot-link" href="https://www.linkedin.com/in/anbu-saravanan-/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
-          <a class="foot-link" href="mailto:xxxxxx@gmail.com" data-email-link>Email</a>
+          <a class="foot-link" href="mailto:xxx" data-email-link>Email</a>
           <button class="foot-link" type="button" data-copy-email>Copy email</button>
         </div>
       </div>
+
+      <p class="mono site-foot__sync" data-sync-note hidden></p>
     </div>
   </footer>
 
@@ -652,36 +283,36 @@
     <div class="modal" role="dialog" aria-modal="true" aria-labelledby="support-title" aria-describedby="support-desc">
       <div class="modal__head">
         <div>
-          <p class="eyebrow mono">Open-source support</p>
-          <h2 class="modal__title" id="support-title">Fuel open-source work</h2>
+          <p class="eyebrow mono" data-support-eyebrow>Open-source support</p>
+          <h2 class="modal__title" id="support-title" data-support-title>Fuel open-source work</h2>
         </div>
         <button class="icon-btn icon-btn--bare" type="button" data-close-modal aria-label="Close support dialog">
           <svg viewBox="0 0 24 24" aria-hidden="true" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M6 6l12 12M18 6 6 18"></path></svg>
         </button>
       </div>
 
-      <p class="modal__desc" id="support-desc">
-        Support funds time for zero-dependency tooling, acoustic research, and documentation.
+      <p class="modal__desc" id="support-desc" data-support-copy>
+        Support funds time for zero-dependency tooling, acoustic research and documentation.
         Direct UPI transfer, no platform fee.
       </p>
 
-      <!-- The UPI block stays hidden until UPI_ID in main.js is set. -->
+      <!-- Shown only when profile.upiId is not empty. -->
       <div class="upi-block" data-upi-block hidden>
-        <p class="upi-block__label mono">UPI ID</p>
+        <p class="upi-block__label mono" data-upi-label>UPI ID</p>
         <div class="upi-block__row">
           <code class="upi-block__id" id="upi-id"></code>
           <button class="btn btn--ghost btn--sm" type="button" data-copy-upi>Copy</button>
         </div>
       </div>
 
-      <!-- Shown only until a UPI ID exists. -->
-      <p class="modal__note" data-support-fallback hidden>
+      <!-- Shown only while the UPI block is empty. -->
+      <p class="modal__note" data-support-fallback hidden data-support-note>
         Direct UPI details are being set up. Email is the fastest way to reach me now.
       </p>
 
-      <!-- Hidden until upi-qr.png exists, so no empty frame is ever shown. -->
+      <!-- Hidden until profile.hasQr is true and upi-qr.png loads. -->
       <div class="qr-slot" id="qr-slot" hidden>
-        <img class="qr-slot__img" data-src="upi-qr.png" alt="UPI QR code" width="220" height="220" decoding="async" />
+        <img class="qr-slot__img" alt="UPI QR code" width="220" height="220" decoding="async" />
       </div>
 
       <div class="modal__actions">
@@ -689,7 +320,7 @@
           Browse GitHub
           <svg viewBox="0 0 24 24" aria-hidden="true" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"></path></svg>
         </a>
-        <a class="btn btn--ghost btn--sm" href="mailto:xxxxxx@gmail.com" data-email-link>Email me</a>
+        <a class="btn btn--ghost btn--sm" href="mailto:xxx" data-email-link>Email me</a>
         <button class="btn btn--quiet btn--sm" type="button" data-close-modal>Close</button>
       </div>
     </div>

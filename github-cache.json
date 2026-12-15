@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-14T17:21:47.618Z",
+  "syncedAt": "2026-12-15T19:05:00.573Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -8,16 +8,56 @@
   },
   "repos": [
     {
+      "name": "Fret",
+      "description": "Minimalist all-in-one guitar workstation with interactive CAGED & chord-aware shape switching, 12-style lick & TAB generator, Web Audio drum/bass/chord backing studio, reverse scale/chord finder, Circle of Fifths, and multi-tuning chromatic tuner.",
+      "htmlUrl": "https://github.com/Alphalite07/Fret",
+      "homepage": "https://alphalite07.github.io/Fret/",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "fretboard",
+        "fretboard-diagram",
+        "fretboard-trainer",
+        "fretboard-visualizations",
+        "guitar",
+        "guitar-scales",
+        "guitar-tabs",
+        "scales",
+        "tuner"
+      ],
+      "pushedAt": "2026-12-15T17:44:44Z",
+      "updatedAt": "2026-12-12T20:31:08Z",
+      "hasPages": true,
+      "archived": false,
+      "release": "v1.2.0"
+    },
+    {
+      "name": "Local-AI-Workbench",
+      "description": "A local-first, human-gated multi-agent workstation for software engineering and scholarly research.",
+      "htmlUrl": "https://github.com/Alphalite07/Local-AI-Workbench",
+      "homepage": "https://alphalite07.github.io/Local-AI-Workbench/",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-15T14:18:24Z",
+      "updatedAt": "2026-12-15T14:09:41Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
+    },
+    {
       "name": "Alphalite07.github.io",
       "description": "",
       "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
       "homepage": "",
-      "language": "HTML",
+      "language": "JavaScript",
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "pushedAt": "2026-12-14T16:44:04Z",
-      "updatedAt": "2026-06-15T07:25:42Z",
+      "pushedAt": "2026-12-14T17:46:49Z",
+      "updatedAt": "2026-12-14T17:44:09Z",
       "hasPages": true,
       "archived": false,
       "release": null
@@ -120,31 +160,6 @@
       "release": "v1.0.0"
     },
     {
-      "name": "Fret",
-      "description": "Minimalist all-in-one guitar workstation with interactive CAGED & chord-aware shape switching, 12-style lick & TAB generator, Web Audio drum/bass/chord backing studio, reverse scale/chord finder, Circle of Fifths, and multi-tuning chromatic tuner.",
-      "htmlUrl": "https://github.com/Alphalite07/Fret",
-      "homepage": "https://alphalite07.github.io/Fret/",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [
-        "fretboard",
-        "fretboard-diagram",
-        "fretboard-trainer",
-        "fretboard-visualizations",
-        "guitar",
-        "guitar-scales",
-        "guitar-tabs",
-        "scales",
-        "tuner"
-      ],
-      "pushedAt": "2026-12-12T22:43:34Z",
-      "updatedAt": "2026-12-12T20:31:08Z",
-      "hasPages": true,
-      "archived": false,
-      "release": "v1.2.0"
-    },
-    {
       "name": "Bioacoustics-Suite",
       "description": "Marine & ultrasonic (96–500 kHz) bioacoustics workbench uniting Raven Pro, Triton LTSA, PAMGuard, Praat forensics, ecological indices & active-learning AI.",
       "htmlUrl": "https://github.com/Alphalite07/Bioacoustics-Suite",
@@ -198,21 +213,6 @@
       "hasPages": false,
       "archived": false,
       "release": "v1.1.0"
-    },
-    {
-      "name": "Local-AI-Workbench",
-      "description": "A local-first, human-gated multi-agent workstation for software engineering and scholarly research.",
-      "htmlUrl": "https://github.com/Alphalite07/Local-AI-Workbench",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-08T07:01:55Z",
-      "updatedAt": "2026-12-09T10:21:39Z",
-      "hasPages": false,
-      "archived": false,
-      "release": null
     },
     {
       "name": "Monte-Carlo",

@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-16T11:28:03.916Z",
+  "syncedAt": "2026-12-16T20:55:08.575Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -7,36 +7,6 @@
     "followers": 2
   },
   "repos": [
-    {
-      "name": "Alphalite07",
-      "description": "",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07",
-      "homepage": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-15T21:39:44Z",
-      "updatedAt": "2026-12-14T07:57:43Z",
-      "hasPages": false,
-      "archived": false,
-      "release": null
-    },
-    {
-      "name": "Alphalite07.github.io",
-      "description": "",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-15T19:05:01Z",
-      "updatedAt": "2026-12-14T17:44:09Z",
-      "hasPages": true,
-      "archived": false,
-      "release": null
-    },
     {
       "name": "Fret",
       "description": "Minimalist all-in-one guitar workstation with interactive CAGED & chord-aware shape switching, 12-style lick & TAB generator, Web Audio drum/bass/chord backing studio, reverse scale/chord finder, Circle of Fifths, and multi-tuning chromatic tuner.",
@@ -56,11 +26,41 @@
         "scales",
         "tuner"
       ],
-      "pushedAt": "2026-12-15T17:44:44Z",
+      "pushedAt": "2026-12-16T18:39:22Z",
       "updatedAt": "2026-12-12T20:31:08Z",
       "hasPages": true,
       "archived": false,
       "release": "v1.2.0"
+    },
+    {
+      "name": "Alphalite07",
+      "description": "",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-16T14:20:57Z",
+      "updatedAt": "2026-12-14T07:57:43Z",
+      "hasPages": false,
+      "archived": false,
+      "release": null
+    },
+    {
+      "name": "Alphalite07.github.io",
+      "description": "",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-16T11:28:04Z",
+      "updatedAt": "2026-12-14T17:44:09Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
     },
     {
       "name": "Local-AI-Workbench",

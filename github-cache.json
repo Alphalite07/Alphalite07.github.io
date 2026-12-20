@@ -1,27 +1,12 @@
 {
-  "syncedAt": "2026-12-20T04:25:26.117Z",
+  "syncedAt": "2026-12-20T17:03:42.561Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
-    "publicRepos": 21,
+    "publicRepos": 22,
     "followers": 2
   },
   "repos": [
-    {
-      "name": "Alphalite07.github.io",
-      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "https://alphalite07.github.io/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-19T16:47:59Z",
-      "updatedAt": "2026-12-17T06:31:16Z",
-      "hasPages": true,
-      "archived": false,
-      "release": null
-    },
     {
       "name": "Animal-Classifier",
       "description": "DELPHINUS v2.0 — Open cetacean communication & pod intelligence workbench: 500 MB+ hydrophone streaming, Perch 2.0 ONNX (0.865), SIGID signature whistles, language-law tests, Raven Pro/GraphML export & live web demo.",
@@ -47,11 +32,67 @@
         "react",
         "spectrogram"
       ],
-      "pushedAt": "2026-12-19T13:52:34Z",
+      "pushedAt": "2026-12-20T13:03:03Z",
       "updatedAt": "2026-12-18T07:36:24Z",
       "hasPages": true,
       "archived": false,
       "release": "v2.0.0"
+    },
+    {
+      "name": "Rusty",
+      "description": "Capability-negotiated, safety-first Rust workspace: zero-WASI Wasmtime 48 component sandboxing, taint-tracked AI routing, runtime-agnostic core, bounded interop, and supply-chain hardening.",
+      "htmlUrl": "https://github.com/Alphalite07/Rusty",
+      "homepage": "",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "topics": [
+        "ai-infrastructure",
+        "apache-arrow",
+        "component-model",
+        "no-std",
+        "rkyv",
+        "rust",
+        "sandbox",
+        "security",
+        "wasmtime",
+        "webassembly"
+      ],
+      "pushedAt": "2026-12-20T12:36:50Z",
+      "updatedAt": "2026-12-20T12:36:48Z",
+      "hasPages": false,
+      "archived": false,
+      "release": null
+    },
+    {
+      "name": "Alphalite07",
+      "description": "",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07",
+      "homepage": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-20T09:20:55Z",
+      "updatedAt": "2026-12-14T07:57:43Z",
+      "hasPages": false,
+      "archived": false,
+      "release": null
+    },
+    {
+      "name": "Alphalite07.github.io",
+      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "https://alphalite07.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-20T04:25:27Z",
+      "updatedAt": "2026-12-17T06:31:16Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
     },
     {
       "name": "Helixforge",
@@ -82,21 +123,6 @@
       "hasPages": true,
       "archived": false,
       "release": "v1.2"
-    },
-    {
-      "name": "Alphalite07",
-      "description": "",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07",
-      "homepage": "",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-19T09:11:39Z",
-      "updatedAt": "2026-12-14T07:57:43Z",
-      "hasPages": false,
-      "archived": false,
-      "release": null
     },
     {
       "name": "Bioacoustics-Suite",

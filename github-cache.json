@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-20T17:03:42.561Z",
+  "syncedAt": "2026-12-21T04:51:53.293Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -7,6 +7,21 @@
     "followers": 2
   },
   "repos": [
+    {
+      "name": "Alphalite07.github.io",
+      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "https://alphalite07.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-20T17:03:43Z",
+      "updatedAt": "2026-12-17T06:31:16Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
+    },
     {
       "name": "Animal-Classifier",
       "description": "DELPHINUS v2.0 — Open cetacean communication & pod intelligence workbench: 500 MB+ hydrophone streaming, Perch 2.0 ONNX (0.865), SIGID signature whistles, language-law tests, Raven Pro/GraphML export & live web demo.",
@@ -76,21 +91,6 @@
       "pushedAt": "2026-12-20T09:20:55Z",
       "updatedAt": "2026-12-14T07:57:43Z",
       "hasPages": false,
-      "archived": false,
-      "release": null
-    },
-    {
-      "name": "Alphalite07.github.io",
-      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "https://alphalite07.github.io/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-20T04:25:27Z",
-      "updatedAt": "2026-12-17T06:31:16Z",
-      "hasPages": true,
       "archived": false,
       "release": null
     },

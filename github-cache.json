@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T05:33:34.805Z",
+  "syncedAt": "2026-12-24T18:30:42.291Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -9,11 +9,11 @@
   "repos": [
     {
       "name": "AquaSonic",
-      "description": "Cross-platform, MATLAB-independent native Rust bioacoustics & marine PAM workstation uniting Triton, PAMGuard, Raven, BirdNET & Sonic Visualiser — universal audio I/O, ISO 18405 physics, visual model flowcharts, in-app ONNX/CNN AI training, 3D spectrograms, multi-window pop-outs & zero silent errors.",
+      "description": "Cross-platform native Rust & WebAssembly bioacoustics/marine PAM workstation uniting Triton, PAMGuard, Raven, BirdNET & Sonic Visualiser — universal audio I/O, 1e-15 dB SciPy/ISO 18405 parity, visual flowcharts, ONNX/CNN AI training, 3D spectrograms, multi-window pop-outs, live in-app self-test & built-in PDF guide.",
       "htmlUrl": "https://github.com/Alphalite07/AquaSonic",
       "homepage": "https://alphalite07.github.io/AquaSonic/",
       "language": "Rust",
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "topics": [
         "acoustics",
@@ -35,23 +35,8 @@
         "spectrogram-analysis",
         "triton"
       ],
-      "pushedAt": "2026-12-23T20:40:58Z",
-      "updatedAt": "2026-12-23T20:32:08Z",
-      "hasPages": true,
-      "archived": false,
-      "release": null
-    },
-    {
-      "name": "Alphalite07.github.io",
-      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "https://alphalite07.github.io/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-23T18:51:54Z",
-      "updatedAt": "2026-12-17T06:31:16Z",
+      "pushedAt": "2026-12-24T13:39:41Z",
+      "updatedAt": "2026-12-24T13:16:24Z",
       "hasPages": true,
       "archived": false,
       "release": null
@@ -65,9 +50,24 @@
       "stars": 0,
       "forks": 0,
       "topics": [],
-      "pushedAt": "2026-12-23T09:56:45Z",
+      "pushedAt": "2026-12-24T10:19:20Z",
       "updatedAt": "2026-12-14T07:57:43Z",
       "hasPages": false,
+      "archived": false,
+      "release": null
+    },
+    {
+      "name": "Alphalite07.github.io",
+      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "https://alphalite07.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-24T05:33:36Z",
+      "updatedAt": "2026-12-17T06:31:16Z",
+      "hasPages": true,
       "archived": false,
       "release": null
     },

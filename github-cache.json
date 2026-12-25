@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-24T18:30:42.291Z",
+  "syncedAt": "2026-12-25T05:20:46.958Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -7,6 +7,21 @@
     "followers": 2
   },
   "repos": [
+    {
+      "name": "Alphalite07.github.io",
+      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "https://alphalite07.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-24T18:30:43Z",
+      "updatedAt": "2026-12-17T06:31:16Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
+    },
     {
       "name": "AquaSonic",
       "description": "Cross-platform native Rust & WebAssembly bioacoustics/marine PAM workstation uniting Triton, PAMGuard, Raven, BirdNET & Sonic Visualiser — universal audio I/O, 1e-15 dB SciPy/ISO 18405 parity, visual flowcharts, ONNX/CNN AI training, 3D spectrograms, multi-window pop-outs, live in-app self-test & built-in PDF guide.",
@@ -53,21 +68,6 @@
       "pushedAt": "2026-12-24T10:19:20Z",
       "updatedAt": "2026-12-14T07:57:43Z",
       "hasPages": false,
-      "archived": false,
-      "release": null
-    },
-    {
-      "name": "Alphalite07.github.io",
-      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "https://alphalite07.github.io/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-24T05:33:36Z",
-      "updatedAt": "2026-12-17T06:31:16Z",
-      "hasPages": true,
       "archived": false,
       "release": null
     },

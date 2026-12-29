@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-28T22:11:42.270Z",
+  "syncedAt": "2026-12-29T06:36:37.655Z",
   "profile": {
     "login": "Alphalite07",
     "name": "Anbu Saravanan",
@@ -7,6 +7,21 @@
     "followers": 2
   },
   "repos": [
+    {
+      "name": "Alphalite07.github.io",
+      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
+      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
+      "homepage": "https://alphalite07.github.io/",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "topics": [],
+      "pushedAt": "2026-12-28T22:11:43Z",
+      "updatedAt": "2026-12-17T06:31:16Z",
+      "hasPages": true,
+      "archived": false,
+      "release": null
+    },
     {
       "name": "Alphalite07",
       "description": "",
@@ -52,21 +67,6 @@
       ],
       "pushedAt": "2026-12-28T06:57:57Z",
       "updatedAt": "2026-12-28T05:54:41Z",
-      "hasPages": true,
-      "archived": false,
-      "release": null
-    },
-    {
-      "name": "Alphalite07.github.io",
-      "description": "Personal portfolio website hosted on GitHub Pages — built with vanilla HTML, CSS, and JavaScript, with automated GitHub data syncing via GitHub Actions.",
-      "htmlUrl": "https://github.com/Alphalite07/Alphalite07.github.io",
-      "homepage": "https://alphalite07.github.io/",
-      "language": "JavaScript",
-      "stars": 0,
-      "forks": 0,
-      "topics": [],
-      "pushedAt": "2026-12-28T05:36:56Z",
-      "updatedAt": "2026-12-17T06:31:16Z",
       "hasPages": true,
       "archived": false,
       "release": null
